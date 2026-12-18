@@ -1,0 +1,48 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "adf-retail-project1912"
+        },
+        "ls_azuresql_password": {
+            "value": ""
+        },
+        "ls_adls_accountKey": {
+            "value": ""
+        },
+        "ls_http_github_password": {
+            "value": ""
+        },
+        "ls_databricks_accessToken": {
+            "value": ""
+        },
+        "ls_azuresql_properties_typeProperties_server": {
+            "value": "sql-retail-project19.database.windows.net"
+        },
+        "ls_azuresql_properties_typeProperties_database": {
+            "value": "retaildb"
+        },
+        "ls_azuresql_properties_typeProperties_userName": {
+            "value": "admin26"
+        },
+        "ls_adls_properties_typeProperties_url": {
+            "value": "https://stretailproject1.dfs.core.windows.net/"
+        },
+        "ls_http_github_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/"
+        },
+        "ls_http_github_properties_typeProperties_userName": {
+            "value": "admin26"
+        },
+        "ls_databricks_properties_typeProperties_existingClusterId": {
+            "value": "1218-081028-tyh3xzfm"
+        },
+        "containerUri": {
+            "value": ""
+        },
+        "containerSasToken": {
+            "value": ""
+        }
+    }
+}
